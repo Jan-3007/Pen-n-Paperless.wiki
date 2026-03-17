@@ -81,3 +81,9 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 </div>
 
 
+<table width="100%">  
+<tr>  
+<td align="left">Left Text</td>  
+<td align="right">Right Text</td>  
+</tr>  
+</table>
