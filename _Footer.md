@@ -51,8 +51,8 @@ Pen'n'Paperless Wiki
     <li style="display: inline-block; padding-left: 160px">[License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)</li>
 </ul>
 
-<div style="display: flex;  justify-content: center;">
-<span style="display: inline; border: solid red">Pen'n'Paperless Wiki</span><span style="display: inline; border: solid blue">[[https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE|License]]</span>
+<div style="display: flex">
+<span style="display: inline; border: solid red; float: right">Pen'n'Paperless Wiki</span><span style="display: inline; border: solid blue; float: left">[[https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE|License]]</span>
 </div>
 
 
