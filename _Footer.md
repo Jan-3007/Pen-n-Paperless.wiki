@@ -132,3 +132,38 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 </p>
 
 
+
+<hr>  
+  
+<div style="width: 100%;">  
+<span style="float: left;"><sub>MyProjectName</sub></span>  
+<span style="float: right;"><sub>MIT License</sub></span>  
+</div>
+
+
+
+<hr>  
+  
+<p align="left">  
+<sub>MyProjectName</sub>  
+<span style="float:right;"><sub>MIT License</sub></span>  
+</p>
+
+
+
+<hr>  
+  
+<p align="left">  
+<sub>MyProjectName</sub>  
+<span style="float:right;"><sub>MIT License</sub></span>  
+</p>
+
+
+
+<hr>  
+  
+<p align="left">  
+<sub>MyProjectName&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MIT License</sub>  
+</p>
+
+
