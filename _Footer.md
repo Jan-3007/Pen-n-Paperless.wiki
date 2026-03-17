@@ -87,3 +87,17 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 <td align="right">Right Text</td>  
 </tr>  
 </table>
+
+
+
+
+<hr>  
+  
+<table width="100%">  
+<tr>  
+<td align="left"><sub>MyProjectName</sub></td>  
+<td align="right"><sub>MIT License</sub></td>  
+</tr>  
+</table>
+
+
