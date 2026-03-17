@@ -101,3 +101,18 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 </table>
 
 
+
+
+<table width="100%" style="border: none; border-collapse: collapse;">  
+<tr>  
+<td align="left" style="border: none;">  
+<sub>MyProjectName</sub>  
+</td>  
+<td align="right" style="border: none;">  
+<sub>MIT License</sub>  
+</td>  
+</tr>  
+</table>
+
+
+
