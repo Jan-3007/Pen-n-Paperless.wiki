@@ -75,4 +75,9 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 <span style="display: inline-block"><p>Test</p><p>Text</p></span>
 
 
+<div style="display: flex; justify-content: space-between;">
+  <div class="left">Left Text</div>
+  <div class="right">Right Text</div>
+</div>
+
 
