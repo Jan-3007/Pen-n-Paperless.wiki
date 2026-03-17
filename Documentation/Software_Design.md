@@ -15,7 +15,8 @@
 [<img align="right" src="./../Images/sending_update.jpg" />]
 If the backend decides to send updated data to the frontend the dict/object to send should have the following format.
 
-'''json
+
+```json
 {
     'reload': False,
     'status': 'error',
@@ -25,7 +26,7 @@ If the backend decides to send updated data to the frontend the dict/object to s
         key_3: value
     }
 }
-'''
+```
 
 The frontend then handles the request to reload the full page, evaluates the status and processes the category_key and its data.
 
@@ -34,7 +35,8 @@ The frontend then handles the request to reload the full page, evaluates the sta
 [<img align="right" src="./../Images/requesting_edit.jpg" />]
 When the user makes an input, the data will be collected in js and packaged into an object/dict. It is then send to the backend and should have the following format.
 
-'''json
+
+```json
 {
     method: 'POST',
     headers: {'Content-Type':'application/json'}
@@ -44,4 +46,4 @@ When the user makes an input, the data will be collected in js and packaged into
         }
     }
 }
-'''
+```
