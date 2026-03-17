@@ -1,5 +1,37 @@
 
 
+# Layers
+
+
+```mermaid
+architecture-beta
+    group frontend(internet)[Frontend]
+    
+    service html(web)[HTML] in frontend
+    service css(web)[CSS] in frontend
+    service js(web)[JavaScript] in frontend
+    
+    html:R -- L:css
+    js:R -- L:html
+    
+    
+    group backend(server)[Backend]
+    
+    service db(database)[Database] in backend
+    service python(server)[Python] in backend
+    
+    python:B -- T:db
+    
+    
+    junction communication
+    junction jscomm
+    
+    communication:B --> T:python{group}
+    communication:T --> B:html{group}
+    communication:L -- R:jscomm
+    jscomm:T --> B:js{group}
+    
+```
 
 
 
@@ -7,7 +39,14 @@
 
 
 
+
+
 ## The Backend
+
+
+
+
+
 
 ## Data Transfer
 
