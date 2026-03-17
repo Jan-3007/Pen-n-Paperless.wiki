@@ -1,8 +1,7 @@
 ---
 header_enum: true
----
+...
 
-[[_TOC_|levels = 3]]
 
 
 # Layers
