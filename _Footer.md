@@ -1,8 +1,12 @@
 
 
+
+
 Pen'n'Paperless Wiki
 
 [License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)
+
+
 
 
 <span style="text-align: right">Pen'n'Paperless Wiki</span>
@@ -22,10 +26,30 @@ Pen'n'Paperless Wiki
 <span style="display: inline">[[https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE|License]]</span>
 </div>
 
+
+
+
+
 <div> 
 <div style="float: left; padding: 5px">Pen'n'Paperless Wiki</div>
-<div style="float:left; padding: 5px">[License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)</div>
+<span style="float:left; padding: 5px">[License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)</span>
 </div>
+
+
+
+
+<ul style="list-style-type: none">
+    <li style="display: inline-block; padding-right: 160px">Pen'n'Paperless Wiki</li>
+    <li style="display: inline-block; padding-left: 160px">test</li>
+</ul>
+
+
+
+
+<ul style="list-style-type: none">
+    <li style="display: inline-block; padding-right: 160px">Pen'n'Paperless Wiki</li>
+    <li style="display: inline-block; padding-left: 160px">[License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)</li>
+</ul>
 
 
 
