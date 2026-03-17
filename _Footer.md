@@ -105,7 +105,7 @@ Pen'n'Paperless Wiki | [License](https://github.com/Jan-3007/Pen-n-Paperless/blo
 
 <table width="100%" style="border: none; border-collapse: collapse;">  
 <tr>  
-<td align="left" style="border: none;">  
+<td align="left" style="border: none; width=50%">  
 <sub>MyProjectName</sub>  
 </td>  
 <td align="right" style="border: none;">  
