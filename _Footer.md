@@ -24,7 +24,7 @@ Pen'n'Paperless Wiki
 
 <div> 
 <div style="float: left; padding: 5px">Pen'n'Paperless Wiki</div>
-<div style="float:left; padding: 5px">[[https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE|License]]</div>
+<div style="float:left; padding: 5px">[License](https://github.com/Jan-3007/Pen-n-Paperless/blob/332c0d5129710f1387ebe8dc40621d4bafc4de83/LICENSE)</div>
 </div>
 
 
