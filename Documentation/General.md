@@ -6,6 +6,7 @@
 ## Directory structure
 
 
+
 ## The Frontend
 
 Frontend written in HTML, CSS and JavaScript
